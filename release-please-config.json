@@ -3,6 +3,8 @@
   "packages": {
     ".": {
       "release-type": "elixir",
+      "draft": true,
+      "force-tag-creation": true,
       "bump-minor-pre-major": true,
       "bump-patch-for-minor-pre-major": true
     }
