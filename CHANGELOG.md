@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/joshrotenberg/lingua_ex/compare/v0.4.0...v0.4.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* repair precompiled NIF release builds ([fe38993](https://github.com/joshrotenberg/lingua_ex/commit/fe38993971858018e210d58c65b0da2ffe424326))
+
 ## [0.4.0](https://github.com/joshrotenberg/lingua_ex/compare/v0.3.6...v0.4.0) (2026-12-13)
 
 
