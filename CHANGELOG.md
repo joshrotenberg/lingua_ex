@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.0](https://github.com/joshrotenberg/lingua_ex/compare/v0.3.6...v0.4.0) (2026-12-13)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires Elixir 1.16 or later; NIF version 2.15 artifacts are no longer built.
+
+### Features
+
+* update lingua to 1.8.0, rustler to 0.38, rustler_precompiled to 0.10 ([21406c8](https://github.com/joshrotenberg/lingua_ex/commit/21406c8ffad98d6fd66becbfe6ccc9278ca89926))
+
 ## [0.3.6](https://github.com/joshrotenberg/lingua_ex/compare/v0.3.5...v0.3.6) (2026-01-17)
 
 
