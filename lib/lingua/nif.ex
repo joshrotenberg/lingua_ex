@@ -9,6 +9,7 @@ defmodule Lingua.Nif do
     base_url: "https://github.com/joshrotenberg/lingua_ex/releases/download/v#{version}",
     force_build: System.get_env("LINGUA_BUILD") in ["1", "true"],
     version: version,
+    nif_versions: ["2.16", "2.17", "2.18"],
     targets: [
       "aarch64-apple-darwin",
       "aarch64-unknown-linux-gnu",

@@ -11,10 +11,10 @@ path = "src/lib.rs"
 
 [features]
 default = []
-nif_version_2_15 = ["rustler/nif_version_2_15"]
 nif_version_2_16 = ["rustler/nif_version_2_16"]
 nif_version_2_17 = ["rustler/nif_version_2_17"]
+nif_version_2_18 = ["rustler/nif_version_2_18"]
 
 [dependencies]
-lingua = "1.7.2"
-rustler = "0.37.2"
+lingua = "1.8.0"
+rustler = "0.38.0"

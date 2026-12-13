@@ -7,10 +7,8 @@ defmodule Lingua.MixProject do
     [
       app: :lingua,
       version: @version,
-      # rustler aims to support the three latest Elixir and Erlang versions
-      # so with Elixir 1.15 this is 1.13, 1.14, and 1.15
-      # + Erlang/OTP 26, 25 and 24
-      elixir: "~> 1.13",
+      # rustler_precompiled 0.10 requires Elixir 1.16+
+      elixir: "~> 1.16",
       start_permanent: Mix.env() == :prod,
       description: description(),
       test_coverage: [tool: ExCoveralls],
@@ -49,12 +47,12 @@ defmodule Lingua.MixProject do
 
   defp deps do
     [
-      {:rustler_precompiled, "~> 0.8.4"},
-      {:rustler, "~> 0.37.1", optional: true},
+      {:rustler_precompiled, "~> 0.10.1"},
+      {:rustler, "~> 0.38.0", optional: true},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:excoveralls, "~> 0.16", only: :test},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
-      {:ex_doc, "~> 0.34", only: :dev, runtime: false}
+      {:ex_doc, "~> 0.40", only: :dev, runtime: false}
     ]
   end
 end
